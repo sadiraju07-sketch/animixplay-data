@@ -331,6 +331,16 @@
       "server1": "https://drive.google.com/file/d/1TVKtuf-1QSfh6OhPJLepfSVeuTyRD2X0/view?usp=drivesdk",
       "server2": "https://kappalol.com/613I04",
       "download": "https://kappalol.com/613I04"
+    },
+    {
+      "id": "s2e9",
+      "episode": 9,
+      "title": "Let's Keep It a Secret",
+      "duration": "24m",
+      "thumbnail": "https://media.themoviedb.org/t/p/w640_and_h360_face/qY1c8P5VQu4HGPlOhwVV5wCkhdc.jpg",
+      "server1": "https://drive.google.com/file/d/1GiuqFaInaWN2b4YLexYBM4VX0NLdrN96/view?usp=drivesdk",
+      "server2": "https://kappalol.com/xZmSRy",
+      "download": "https://kappalol.com/xZmSRy"
     }
   ]
 }
