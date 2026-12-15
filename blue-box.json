@@ -341,6 +341,16 @@
       "server1": "https://drive.google.com/file/d/1GiuqFaInaWN2b4YLexYBM4VX0NLdrN96/view?usp=drivesdk",
       "server2": "https://kappalol.com/xZmSRy",
       "download": "https://kappalol.com/xZmSRy"
+    },
+    {
+      "id": "s2e10",
+      "episode": 10,
+      "title": "Just the Two of Us",
+      "duration": "24m",
+      "thumbnail": "https://media.themoviedb.org/t/p/w640_and_h360_face/6PG68NFlMh0Aar65ZhnLWAKLAlF.jpg",
+      "server1": "https://drive.google.com/file/d/1MUJbq-otPbvJW8xL9dt5NCaUDHGzVUx8/view?usp=drivesdk",
+      "server2": "https://kappalol.com/nLL6gd",
+      "download": "https://kappalol.com/nLL6gd"
     }
   ]
 }
