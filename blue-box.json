@@ -351,6 +351,26 @@
       "server1": "https://drive.google.com/file/d/1MUJbq-otPbvJW8xL9dt5NCaUDHGzVUx8/view?usp=drivesdk",
       "server2": "https://kappalol.com/nLL6gd",
       "download": "https://kappalol.com/nLL6gd"
+    },
+    {
+      "id": "s2e11",
+      "episode": 11,
+      "title": "As Time Goes By",
+      "duration": "24m",
+      "thumbnail": "https://media.themoviedb.org/t/p/w640_and_h360_face/rPACJVBhjh1B39ytzi7qXCqszpk.jpg",
+      "server1": "https://drive.google.com/file/d/1vC29zofYWDkM1nnNLu8wyNPI5bf9g6ho/view?usp=drivesdk",
+      "server2": "https://kappalol.com/uLoWvC",
+      "download": "https://kappalol.com/uLoWvC"
+    },
+    {
+      "id": "s2e12",
+      "episode": 12,
+      "title": "My Boyfriend Is...",
+      "duration": "24m",
+      "thumbnail": "https://media.themoviedb.org/t/p/w640_and_h360_face/vOpsL7lREhvnrpp9QYmT30t6Gfb.jpg",
+      "server1": "https://drive.google.com/file/d/1M2NRV1FvTydjNdW64J_-C53vDR2XYa-l/view?usp=drivesdk",
+      "server2": "https://kappalol.com/GngTS0",
+      "download": "https://kappalol.com/GngTS0"
     }
   ]
 }
